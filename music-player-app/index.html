@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="music-player">
+            <div class="player-header">
+                <h1>Music Player</h1>
+            </div>
+
+            <div class="album-art">
+                <div class="album-placeholder">
+                    <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="60" cy="60" r="60" fill="#667eea"/>
+                        <circle cx="60" cy="60" r="20" fill="#1a202c"/>
+                        <circle cx="60" cy="60" r="5" fill="#667eea"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="track-info">
+                <h2 class="track-title">Track Title</h2>
+                <p class="track-artist">Artist Name</p>
+            </div>
+
+            <div class="progress-container">
+                <div class="time current-time">0:00</div>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                    <input type="range" class="progress-slider" min="0" max="100" value="0">
+                </div>
+                <div class="time duration-time">0:00</div>
+            </div>
+
+            <div class="controls">
+                <button class="control-btn" id="prevBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/>
+                    </svg>
+                </button>
+                <button class="control-btn play-btn" id="playBtn">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
+                <button class="control-btn" id="nextBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M16 18h2V6h-2zm-11-7l8.5-6v12z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="volume-container">
+                <svg class="volume-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/>
+                </svg>
+                <input type="range" class="volume-slider" min="0" max="100" value="70">
+            </div>
+
+            <div class="playlist">
+                <h3>Playlist</h3>
+                <div class="playlist-items">
+                    <div class="playlist-item active" data-index="0">
+                        <span class="track-number">1</span>
+                        <div class="track-details">
+                            <div class="playlist-track-title">Summer Vibes</div>
+                            <div class="playlist-track-artist">Demo Artist</div>
+                        </div>
+                        <span class="track-duration">3:45</span>
+                    </div>
+                    <div class="playlist-item" data-index="1">
+                        <span class="track-number">2</span>
+                        <div class="track-details">
+                            <div class="playlist-track-title">Night Dreams</div>
+                            <div class="playlist-track-artist">Demo Artist</div>
+                        </div>
+                        <span class="track-duration">4:12</span>
+                    </div>
+                    <div class="playlist-item" data-index="2">
+                        <span class="track-number">3</span>
+                        <div class="track-details">
+                            <div class="playlist-track-title">Morning Coffee</div>
+                            <div class="playlist-track-artist">Demo Artist</div>
+                        </div>
+                        <span class="track-duration">2:58</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
